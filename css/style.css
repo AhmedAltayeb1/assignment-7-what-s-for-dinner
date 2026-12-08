@@ -1,0 +1,141 @@
+body{
+background-color: #FFFCEA;    
+}
+#recipeTabs .nav-link {
+  color: #687386;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+}
+
+#recipeTabs .nav-link:hover {
+  border-bottom-color: transparent;
+}
+
+#recipeTabs .nav-link.active {
+  color: #ff6500 !important;
+  border-bottom: 2px solid #ff6500 !important;
+}
+
+/* Ingredients */
+.ingredients-box {
+  background: #fff9e9;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.ingredient-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #27364c;
+}
+
+.ingredient-row:last-child {
+  margin-bottom: 0;
+}
+
+.ingredient-number {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+  background: #ff6500;
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+/* Instructions */
+.instructions-box {
+  max-height: 350px;
+  overflow-y: auto;
+  padding-right: 12px;
+}
+
+.instruction-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  color: #44536b;
+  line-height: 1.6;
+}
+
+.instruction-number {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+  background: #ff6500;
+  border-radius: 16px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Nutrition */
+.nutrition-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 72px;
+  padding: 14px 16px;
+  background: #f7f8fa;
+  border-radius: 14px;
+  color: #27364c;
+}
+
+.nutrition-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nutrition-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.nutrition-value {
+  color: #101a2d;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Chef's Tips */
+.tip-card {
+  padding: 18px;
+  color: #27364c;
+  background: #fff9e9;
+  border-left: 4px solid #ffad00;
+  border-radius: 12px;
+}
+
+.tip-card i {
+  color: #e87500;
+  margin-right: 10px;
+}
+
+#recipeTabs .nav-link {
+  border-bottom: 2px solid transparent !important;
+}
+
+#recipeTabs .nav-link:hover {
+  border-bottom-color: transparent !important;
+}
+
+#recipeTabs .nav-link.active {
+  color: #ff6500 !important;
+  border-bottom: 2px solid #ff6500 !important;
+}
